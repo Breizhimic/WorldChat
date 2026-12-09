@@ -5,7 +5,9 @@ web. Chacun écrit dans sa langue ; le message part tel quel, et **c'est l'appar
 du destinataire qui le traduit** dans sa langue de lecture. La traduction n'est
 jamais envoyée au serveur.
 
-**[Ouvrir WorldChat](https://breizhimic.github.io/WorldChat/)**
+> **Démo en ligne en pause.** Le site [breizhimic.github.io/WorldChat](https://breizhimic.github.io/WorldChat/)
+> s'ouvre, mais ne peut pas se connecter : l'offre gratuite de Supabase suspend
+> le projet après une période sans activité. Je la relance sur demande.
 
 ![WorldChat : Alice lit en français les messages que Ben a écrits en anglais](docs/apercu.png)
 
