@@ -7,7 +7,7 @@ jamais envoyée au serveur.
 
 > **Démo en ligne en pause.** Le site [breizhimic.github.io/WorldChat](https://breizhimic.github.io/WorldChat/)
 > s'ouvre, mais ne peut pas se connecter : l'offre gratuite de Supabase suspend
-> le projet après une période sans activité. Je la relance sur demande.
+> le projet après une période sans activité. Je relance la démo sur demande.
 
 ![WorldChat : Alice lit en français les messages que Ben a écrits en anglais](docs/apercu.png)
 
